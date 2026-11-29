@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1351
+# TOTAL: 1354
 
 payload:
   - DOMAIN-KEYWORD,m-team
@@ -337,6 +337,7 @@ payload:
   - DOMAIN-SUFFIX,diyiedu.com
   - DOMAIN-SUFFIX,dldcsj.com
   - DOMAIN-SUFFIX,dnshe.com
+  - DOMAIN-SUFFIX,doc110.com
   - DOMAIN-SUFFIX,docker.1panel.live
   - DOMAIN-SUFFIX,docker.kejilion.pro
   - DOMAIN-SUFFIX,docker.unsee.tech
@@ -586,6 +587,7 @@ payload:
   - DOMAIN-SUFFIX,hwwlyz.com
   - DOMAIN-SUFFIX,hwzuku.com
   - DOMAIN-SUFFIX,hybiome.com
+  - DOMAIN-SUFFIX,hzhuanen.top
   - DOMAIN-SUFFIX,hzlawyer.net
   - DOMAIN-SUFFIX,hzqsn.com
   - DOMAIN-SUFFIX,hzssjp.com
@@ -658,6 +660,7 @@ payload:
   - DOMAIN-SUFFIX,jjzyy.org
   - DOMAIN-SUFFIX,jkgeek.com
   - DOMAIN-SUFFIX,jnsjz.com
+  - DOMAIN-SUFFIX,jqcha.com
   - DOMAIN-SUFFIX,jsj.top
   - DOMAIN-SUFFIX,jspvz.com
   - DOMAIN-SUFFIX,jtti.cc

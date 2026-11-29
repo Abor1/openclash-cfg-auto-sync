@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1336
+# TOTAL: 1339
 
 payload:
   - '+.00333118.com'
@@ -334,6 +334,7 @@ payload:
   - '+.diyiedu.com'
   - '+.dldcsj.com'
   - '+.dnshe.com'
+  - '+.doc110.com'
   - '+.docker.1panel.live'
   - '+.docker.kejilion.pro'
   - '+.docker.unsee.tech'
@@ -583,6 +584,7 @@ payload:
   - '+.hwwlyz.com'
   - '+.hwzuku.com'
   - '+.hybiome.com'
+  - '+.hzhuanen.top'
   - '+.hzlawyer.net'
   - '+.hzqsn.com'
   - '+.hzssjp.com'
@@ -655,6 +657,7 @@ payload:
   - '+.jjzyy.org'
   - '+.jkgeek.com'
   - '+.jnsjz.com'
+  - '+.jqcha.com'
   - '+.jsj.top'
   - '+.jspvz.com'
   - '+.jtti.cc'
