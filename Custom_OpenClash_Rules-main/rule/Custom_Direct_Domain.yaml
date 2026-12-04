@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1461
+# TOTAL: 1468
 
 payload:
   - '+.00333118.com'
@@ -534,6 +534,7 @@ payload:
   - '+.haojieyun.com'
   - '+.haoxueche.com'
   - '+.harbourmooc.com'
+  - '+.haruhana.icu'
   - '+.hbcof.com'
   - '+.hbctic.com'
   - '+.hbymfswz.com'
@@ -804,6 +805,7 @@ payload:
   - '+.mifon.com'
   - '+.mifosy.com'
   - '+.mikus.ink'
+  - '+.mimipow.com'
   - '+.minekuai.com'
   - '+.minor-api-os.hoyoverse.com'
   - '+.miraiemby.com'
@@ -836,6 +838,7 @@ payload:
   - '+.mytentv.com'
   - '+.myviewcloud.com'
   - '+.mzbcars.com'
+  - '+.n5m2m.cc'
   - '+.naitanghuyu.com'
   - '+.naixi.com'
   - '+.nanhuabx.com'
@@ -855,6 +858,7 @@ payload:
   - '+.nn.ci'
   - '+.no-mad-sub.one'
   - '+.nodcloud.com'
+  - '+.noth.me'
   - '+.noyer.eu.org'
   - '+.nq6jitu4y.com'
   - '+.nuanxinhm.com'
@@ -943,6 +947,7 @@ payload:
   - '+.qinglue.com'
   - '+.qiongshu.net'
   - '+.qiuquan.org'
+  - '+.qjfyx.com'
   - '+.qjmotorlink.com'
   - '+.qmeng.top'
   - '+.qmpx.net'
@@ -1120,6 +1125,7 @@ payload:
   - '+.tracker.ink'
   - '+.trjho.com'
   - '+.ts3.ink'
+  - '+.ttcl.top'
   - '+.ttshitu.com'
   - '+.tualatin.club'
   - '+.tulipsport.com'
@@ -1317,6 +1323,7 @@ payload:
   - '+.yunzuoye.net'
   - '+.yx007.com'
   - '+.yydsys.de'
+  - '+.yylit.com'
   - '+.yyshub.top'
   - '+.yyxdmn.com'
   - '+.yzcsoft.com'
