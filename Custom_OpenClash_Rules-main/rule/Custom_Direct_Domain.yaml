@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1468
+# TOTAL: 1475
 
 payload:
   - '+.00333118.com'
@@ -47,6 +47,7 @@ payload:
   - '+.373979.cc'
   - '+.37rk0rihje.com'
   - '+.3ced.top'
+  - '+.3cfood.com'
   - '+.3d-apollo.com'
   - '+.3dwhere.com'
   - '+.3gxk.net'
@@ -305,6 +306,7 @@ payload:
   - '+.cqnbmarathon.com'
   - '+.crrcgo.cc'
   - '+.crtyhr.com'
+  - '+.csasnet.net'
   - '+.csqaq.com'
   - '+.csrqoa.com'
   - '+.ctzpj.com'
@@ -479,6 +481,7 @@ payload:
   - '+.goalmapapp.com'
   - '+.goka.top'
   - '+.gongxiangjizhang.com'
+  - '+.gonkamasn.com'
   - '+.goodq.top'
   - '+.goofish.pro'
   - '+.googoc.com'
@@ -708,6 +711,7 @@ payload:
   - '+.kelexuexi.com'
   - '+.keyoo.com'
   - '+.kgithub.com'
+  - '+.kingfeer.com'
   - '+.kiwiot.com'
   - '+.kke.com.hk'
   - '+.kkmmy.com'
@@ -1037,6 +1041,7 @@ payload:
   - '+.socbro.com'
   - '+.sofan.in'
   - '+.sollin.top'
+  - '+.soofun.online'
   - '+.soulteary.com'
   - '+.spisec.com'
   - '+.spst1.com'
@@ -1295,6 +1300,7 @@ payload:
   - '+.yicaiykt.com'
   - '+.yikeapi.com'
   - '+.yingshi.dog'
+  - '+.yinuofuli.com'
   - '+.yishares.com'
   - '+.yiso.fun'
   - '+.yixc.com'
@@ -1309,6 +1315,7 @@ payload:
   - '+.yojoy.vip'
   - '+.yongyu.xyz'
   - '+.yooc.me'
+  - '+.yoouxuan.com'
   - '+.youkuimg.icu'
   - '+.youqian.pro'
   - '+.youzhiyouxing.com'
