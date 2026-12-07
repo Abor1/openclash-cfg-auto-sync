@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1478
+# TOTAL: 1483
 
 payload:
   - '+.00333118.com'
@@ -116,6 +116,7 @@ payload:
   - '+.a047.com'
   - '+.a0d.top'
   - '+.aaawz.cc'
+  - '+.abctimecdn.com'
   - '+.abctougu.com'
   - '+.acepanel.net'
   - '+.acgdraw.com'
@@ -129,6 +130,7 @@ payload:
   - '+.adobe.com'
   - '+.adosmo.com'
   - '+.adsmart.cc'
+  - '+.adyunyi.com'
   - '+.afeica.com'
   - '+.afuns.me'
   - '+.agag.pp.ua'
@@ -685,6 +687,7 @@ payload:
   - '+.jspvz.com'
   - '+.jtti.cc'
   - '+.juantui.com'
+  - '+.jufenba.com'
   - '+.julebu.co'
   - '+.jxjktzjt.com'
   - '+.jxpp.com'
@@ -1262,6 +1265,7 @@ payload:
   - '+.xiuxitong.com'
   - '+.xiwang.com'
   - '+.xixih.cc'
+  - '+.xkdaili.com'
   - '+.xkkapk.com'
   - '+.xmearth.online'
   - '+.xmsnh.com'
@@ -1294,6 +1298,7 @@ payload:
   - '+.ydayc.com'
   - '+.ydxian.xyz'
   - '+.yeguo-duanju.online'
+  - '+.yeguo.app'
   - '+.yeguodj.com'
   - '+.ygdj17.com'
   - '+.yh29798.com'
