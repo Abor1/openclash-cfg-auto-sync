@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1496
+# TOTAL: 1501
 
 payload:
   - '+.00333118.com'
@@ -422,6 +422,7 @@ payload:
   - '+.fm-vip.com'
   - '+.fnspeed.net'
   - '+.fofuai.com'
+  - '+.fosunxcz.com'
   - '+.founderyt.com'
   - '+.fowep.com'
   - '+.freetv.top'
@@ -494,6 +495,7 @@ payload:
   - '+.goofish.pro'
   - '+.googoc.com'
   - '+.gootho.com'
+  - '+.gou.fan'
   - '+.gpetrip.com'
   - '+.gpgwx.com'
   - '+.greennet-inc.com'
@@ -969,6 +971,7 @@ payload:
   - '+.qmeng.top'
   - '+.qmpx.net'
   - '+.qpe27.top'
+  - '+.qqzeng.com'
   - '+.qswpt.com'
   - '+.quanxinfu.com'
   - '+.quanzhua.com'
@@ -1076,6 +1079,7 @@ payload:
   - '+.suto.top'
   - '+.suu-fun.com'
   - '+.suyur.com'
+  - '+.svenson.vip'
   - '+.svyun.com'
   - '+.sxdidc.com'
   - '+.sxjd.ink'
@@ -1270,6 +1274,7 @@ payload:
   - '+.xingmojs.com'
   - '+.xingpaste.com'
   - '+.xingyaozhilian.com'
+  - '+.xinjngtech.com'
   - '+.xinstall.top'
   - '+.xinxinlan.ink'
   - '+.xinyonghome.com'
