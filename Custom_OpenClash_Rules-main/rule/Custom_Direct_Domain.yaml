@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1548
+# TOTAL: 1551
 
 payload:
   - '+.00333118.com'
@@ -773,6 +773,7 @@ payload:
   - '+.leelen.com'
   - '+.letaoedu.com'
   - '+.letnovel3.com'
+  - '+.leux.cc'
   - '+.leux.net'
   - '+.lezuan6.com'
   - '+.lfdapengu.com'
@@ -1147,6 +1148,7 @@ payload:
   - '+.tcp.pub'
   - '+.tcp5.com'
   - '+.tcy365.net'
+  - '+.tdp.fan'
   - '+.tdrgame.top'
   - '+.teoyouth.com'
   - '+.terra-master.com'
@@ -1192,6 +1194,7 @@ payload:
   - '+.ttcl.top'
   - '+.ttshitu.com'
   - '+.tualatin.club'
+  - '+.tuihaowu.com'
   - '+.tulipsport.com'
   - '+.tumukaoyan.com'
   - '+.tuxing.art'
