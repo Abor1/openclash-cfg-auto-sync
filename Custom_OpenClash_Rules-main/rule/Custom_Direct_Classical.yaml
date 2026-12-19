@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1759
+# TOTAL: 1764
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -529,6 +529,7 @@ payload:
   - DOMAIN-SUFFIX,fhendj.com
   - DOMAIN-SUFFIX,fileh.xyz
   - DOMAIN-SUFFIX,filej.xyz
+  - DOMAIN-SUFFIX,fileshider.com
   - DOMAIN-SUFFIX,fitkingshop.com
   - DOMAIN-SUFFIX,fjdejing.com
   - DOMAIN-SUFFIX,fjpit.com
@@ -853,6 +854,7 @@ payload:
   - DOMAIN-SUFFIX,kke.com.hk
   - DOMAIN-SUFFIX,kkmmy.com
   - DOMAIN-SUFFIX,kldai.vip
+  - DOMAIN-SUFFIX,klw1.com
   - DOMAIN-SUFFIX,kmeila.com
   - DOMAIN-SUFFIX,koebpmhcce.com
   - DOMAIN-SUFFIX,kuaicha888.com
@@ -1052,6 +1054,7 @@ payload:
   - DOMAIN-SUFFIX,pcwatch.com
   - DOMAIN-SUFFIX,pdf001.com
   - DOMAIN-SUFFIX,pdhnx.com
+  - DOMAIN-SUFFIX,phd3wfh.com
   - DOMAIN-SUFFIX,pheicloud.com
   - DOMAIN-SUFFIX,piedaochuan.top
   - DOMAIN-SUFFIX,pinshuke1.com
@@ -1068,6 +1071,7 @@ payload:
   - DOMAIN-SUFFIX,plusus1.younoyes.com
   - DOMAIN-SUFFIX,plusus2.younoyes.com
   - DOMAIN-SUFFIX,plusus3.younoyes.com
+  - DOMAIN-SUFFIX,polymas.com
   - DOMAIN-SUFFIX,ponyemu.com
   - DOMAIN-SUFFIX,pookcdn.net
   - DOMAIN-SUFFIX,pool.ntp.org
@@ -1137,6 +1141,7 @@ payload:
   - DOMAIN-SUFFIX,saduck.top
   - DOMAIN-SUFFIX,safecaptcha.com
   - DOMAIN-SUFFIX,sanligu.top
+  - DOMAIN-SUFFIX,santiyu.com
   - DOMAIN-SUFFIX,sapphiretech.com
   - DOMAIN-SUFFIX,sbtia.com
   - DOMAIN-SUFFIX,scbaijia.com

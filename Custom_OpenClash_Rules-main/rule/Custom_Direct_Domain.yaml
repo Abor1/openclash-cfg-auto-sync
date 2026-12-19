@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1556
+# TOTAL: 1561
 
 payload:
   - '+.00333118.com'
@@ -432,6 +432,7 @@ payload:
   - '+.fhendj.com'
   - '+.fileh.xyz'
   - '+.filej.xyz'
+  - '+.fileshider.com'
   - '+.fitkingshop.com'
   - '+.fjdejing.com'
   - '+.fjpit.com'
@@ -756,6 +757,7 @@ payload:
   - '+.kke.com.hk'
   - '+.kkmmy.com'
   - '+.kldai.vip'
+  - '+.klw1.com'
   - '+.kmeila.com'
   - '+.koebpmhcce.com'
   - '+.kuaicha888.com'
@@ -955,6 +957,7 @@ payload:
   - '+.pcwatch.com'
   - '+.pdf001.com'
   - '+.pdhnx.com'
+  - '+.phd3wfh.com'
   - '+.pheicloud.com'
   - '+.piedaochuan.top'
   - '+.pinshuke1.com'
@@ -971,6 +974,7 @@ payload:
   - '+.plusus1.younoyes.com'
   - '+.plusus2.younoyes.com'
   - '+.plusus3.younoyes.com'
+  - '+.polymas.com'
   - '+.ponyemu.com'
   - '+.pookcdn.net'
   - '+.pool.ntp.org'
@@ -1040,6 +1044,7 @@ payload:
   - '+.saduck.top'
   - '+.safecaptcha.com'
   - '+.sanligu.top'
+  - '+.santiyu.com'
   - '+.sapphiretech.com'
   - '+.sbtia.com'
   - '+.scbaijia.com'
