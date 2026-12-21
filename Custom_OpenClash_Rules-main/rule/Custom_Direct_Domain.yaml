@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1562
+# TOTAL: 1571
 
 payload:
   - '+.00333118.com'
@@ -190,6 +190,7 @@ payload:
   - '+.arena-cn.com'
   - '+.argotunnel.com'
   - '+.argslink.com'
+  - '+.arkdream.top'
   - '+.armvm.com'
   - '+.aroychmdcl.cc'
   - '+.asgardion.space'
@@ -207,6 +208,7 @@ payload:
   - '+.babawar.com'
   - '+.baicaf.com'
   - '+.baidu94.com'
+  - '+.baidux.shop'
   - '+.baiyishequ.com'
   - '+.bajie.la'
   - '+.bambulab.com'
@@ -243,6 +245,7 @@ payload:
   - '+.bsbsb.top'
   - '+.btgpy.com'
   - '+.btsel5g.cc'
+  - '+.bua.pp.ua'
   - '+.bunny.net'
   - '+.bvmlt.top'
   - '+.bxjddjt.com'
@@ -437,6 +440,7 @@ payload:
   - '+.fjdejing.com'
   - '+.fjpit.com'
   - '+.flingtrainer.com'
+  - '+.flova.tv'
   - '+.fm-vip.com'
   - '+.fnspeed.net'
   - '+.fofuai.com'
@@ -647,6 +651,7 @@ payload:
   - '+.iadlioo.com'
   - '+.ibnjl.shop'
   - '+.ibwm5lynb6.com'
+  - '+.iceawa.com'
   - '+.ichongjiayuan.com'
   - '+.icitycdn.com'
   - '+.icvcs.com'
@@ -690,6 +695,7 @@ payload:
   - '+.itptg.com'
   - '+.itui.cc'
   - '+.iya365.com'
+  - '+.izatcloud.net'
   - '+.jahwaec.com'
   - '+.jbsy20riz9.com'
   - '+.jduoduo.com'
@@ -814,6 +820,7 @@ payload:
   - '+.luxiangwu.com'
   - '+.lw5.co'
   - '+.lx51ib3szv.cc'
+  - '+.lybua.top'
   - '+.lyihub.com'
   - '+.lyilife.com'
   - '+.lzgame.top'
@@ -1227,6 +1234,7 @@ payload:
   - '+.ulife.group'
   - '+.uploadlog.com'
   - '+.upoem1.com'
+  - '+.uqitong.top'
   - '+.us.ci'
   - '+.v-koolsh.com'
   - '+.vanjee.net'
@@ -1411,6 +1419,7 @@ payload:
   - '+.yuanqidesk3.com'
   - '+.yueti.vip'
   - '+.yueyouqu.com'
+  - '+.yukaidi.top'
   - '+.yunchen888.com'
   - '+.yunqin.online'
   - '+.yunzuoye.net'
