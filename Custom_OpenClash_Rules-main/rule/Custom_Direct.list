@@ -623,6 +623,34 @@ DOMAIN-SUFFIX,ahlt10010.com
 # 以下是准备向 GeoSite 上游仓库提交 PR 的国内冷门域名，收录后会注释对应内容
 # ---------------------------------------
 # 以下域名待提交 PR
+# add by Telegram user: Roarling / Date: 2026-12-26 17:14:06
+DOMAIN-SUFFIX,eprintsw.com
+# add by Telegram user: Roarling / Date: 2026-12-26 17:13:02
+DOMAIN-SUFFIX,ciweiyunyin.com
+# add by Rule-Bot Client / Date: 2026-12-26 16:36:30
+DOMAIN-SUFFIX,yh29228.com
+# add by Rule-Bot Client / Date: 2026-12-26 16:21:36
+DOMAIN-SUFFIX,oibpawormg.com
+# add by Rule-Bot Client / Date: 2026-12-26 16:19:26
+DOMAIN-SUFFIX,owpey1jjvm.com
+# add by Rule-Bot Client / Date: 2026-12-26 16:19:20
+DOMAIN-SUFFIX,g7w02h305n.com
+# add by Rule-Bot Client / Date: 2026-12-26 16:19:18
+DOMAIN-SUFFIX,4ae8xsq18s.com
+# add by Rule-Bot Client / Date: 2026-12-26 15:49:32
+DOMAIN-SUFFIX,lodey15i1c6ia4k145h7.com
+# add by Rule-Bot Client / Date: 2026-12-26 15:36:29
+DOMAIN-SUFFIX,8gynq2b.cc
+# add by Rule-Bot Client / Date: 2026-12-26 15:29:33
+DOMAIN-SUFFIX,c31lyi3.cc
+# add by Rule-Bot Client / Date: 2026-12-26 13:41:51
+DOMAIN-SUFFIX,songxichen.com
+# add by Rule-Bot Client / Date: 2026-12-25 22:42:45
+DOMAIN-SUFFIX,yingmuwl.com
+# add by Rule-Bot Client / Date: 2026-12-25 22:08:47
+DOMAIN-SUFFIX,inout.top
+# add by Rule-Bot Client / Date: 2026-12-25 18:43:35
+DOMAIN-SUFFIX,duoduoke.net
 # add by Rule-Bot Client / Date: 2026-12-25 16:40:17
 DOMAIN-SUFFIX,lvbhu.top
 # add by Rule-Bot Client / Date: 2026-12-24 07:30:34
@@ -2406,6 +2434,7 @@ DOMAIN-SUFFIX,kaijiacloud.com
 
 
 # PR 至 felixonmars/dnsmasq-china-list
+DOMAIN-SUFFIX,zjxingyun.xin
 
 
 # PR 至 v2fly/domain-list-community.
