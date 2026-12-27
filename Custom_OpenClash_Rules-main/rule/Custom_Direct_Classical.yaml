@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1812
+# TOTAL: 1819
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -165,6 +165,7 @@ payload:
   - DOMAIN-SUFFIX,4kzn.cc
   - DOMAIN-SUFFIX,4xiaoshuo.org
   - DOMAIN-SUFFIX,4xvr.net
+  - DOMAIN-SUFFIX,51151.casacam.net
   - DOMAIN-SUFFIX,51kandianshi.com
   - DOMAIN-SUFFIX,51mowan.com
   - DOMAIN-SUFFIX,51tbox.com
@@ -261,6 +262,7 @@ payload:
   - DOMAIN-SUFFIX,aitongqian.com
   - DOMAIN-SUFFIX,aixiashu.la
   - DOMAIN-SUFFIX,aiyohoo.com
+  - DOMAIN-SUFFIX,aizuoye100.com
   - DOMAIN-SUFFIX,akamaihd.net
   - DOMAIN-SUFFIX,akamaized.net
   - DOMAIN-SUFFIX,aliziku.com
@@ -895,6 +897,7 @@ payload:
   - DOMAIN-SUFFIX,laogongju.com
   - DOMAIN-SUFFIX,latexlive.com
   - DOMAIN-SUFFIX,laupqc.com
+  - DOMAIN-SUFFIX,lckmzx.com
   - DOMAIN-SUFFIX,ldboost.com
   - DOMAIN-SUFFIX,ldd678.com
   - DOMAIN-SUFFIX,leadweigh.com
@@ -911,6 +914,7 @@ payload:
   - DOMAIN-SUFFIX,liangyuji.com
   - DOMAIN-SUFFIX,libtv.com
   - DOMAIN-SUFFIX,lightmake.site
+  - DOMAIN-SUFFIX,likun.im
   - DOMAIN-SUFFIX,limaogushi.com
   - DOMAIN-SUFFIX,linka2a.net
   - DOMAIN-SUFFIX,linkcircle.net
@@ -971,6 +975,7 @@ payload:
   - DOMAIN-SUFFIX,meloong.com
   - DOMAIN-SUFFIX,members.3322.org
   - DOMAIN-SUFFIX,meoof-pet.com
+  - DOMAIN-SUFFIX,meta-huanxuan.com
   - DOMAIN-SUFFIX,metrix.bar
   - DOMAIN-SUFFIX,mfdqsc.com
   - DOMAIN-SUFFIX,mfosunhani.com
@@ -1328,6 +1333,7 @@ payload:
   - DOMAIN-SUFFIX,tnas.link
   - DOMAIN-SUFFIX,tnas.online
   - DOMAIN-SUFFIX,tongkask.com
+  - DOMAIN-SUFFIX,tongpubg.cloud
   - DOMAIN-SUFFIX,tongxids.com
   - DOMAIN-SUFFIX,tool56.com
   - DOMAIN-SUFFIX,topkee.com
@@ -1524,6 +1530,7 @@ payload:
   - DOMAIN-SUFFIX,yibanbianji.com
   - DOMAIN-SUFFIX,yicaiykt.com
   - DOMAIN-SUFFIX,yifanera.com
+  - DOMAIN-SUFFIX,yihetang.com
   - DOMAIN-SUFFIX,yikeapi.com
   - DOMAIN-SUFFIX,yilihui.com
   - DOMAIN-SUFFIX,yingmuwl.com
