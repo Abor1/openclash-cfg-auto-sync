@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1616
+# TOTAL: 1621
 
 payload:
   - '+.00333118.com'
@@ -1044,6 +1044,7 @@ payload:
   - '+.qianyuanshutou.com'
   - '+.qiaoqiaoyun.com'
   - '+.qiaoxuesi.com'
+  - '+.qibook.com'
   - '+.qingjiansoft.com'
   - '+.qinglue.com'
   - '+.qiongshu.net'
@@ -1132,6 +1133,7 @@ payload:
   - '+.shuqiandiqiu.com'
   - '+.shytkjgs.com'
   - '+.shyxhy.com'
+  - '+.sinocld.com'
   - '+.sisiim.com'
   - '+.sixloy428.top'
   - '+.sjchess.com'
@@ -1157,6 +1159,7 @@ payload:
   - '+.spisec.com'
   - '+.spst1.com'
   - '+.sptv.ii00.cc'
+  - '+.sqwannet.com'
   - '+.ssjj2.com'
   - '+.stargame.group'
   - '+.starlink.uno'
@@ -1226,6 +1229,7 @@ payload:
   - '+.tianlala.com'
   - '+.tianruo.xyz'
   - '+.timbrd.com'
+  - '+.timebook.cc'
   - '+.tixue.net'
   - '+.tjfuxinjia.com'
   - '+.tjnhscgs.com'
@@ -1337,6 +1341,7 @@ payload:
   - '+.wuhanjijin.com'
   - '+.wwwh.eu.org'
   - '+.wwwwqq.com'
+  - '+.wx-gascloud.com'
   - '+.wxdw.top'
   - '+.wyswgb.com'
   - '+.x-gpu.com'
