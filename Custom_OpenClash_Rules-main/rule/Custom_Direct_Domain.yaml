@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1626
+# TOTAL: 1632
 
 payload:
   - '+.00333118.com'
@@ -33,6 +33,7 @@ payload:
   - '+.17van.com'
   - '+.18927710.com'
   - '+.1996999.xyz'
+  - '+.1lg35zb.cc'
   - '+.1o057bolbb.com'
   - '+.1panel.dev'
   - '+.204cloud.com'
@@ -161,6 +162,7 @@ payload:
   - '+.aigodlike.com'
   - '+.aimes-soft.com'
   - '+.ainfinit.com'
+  - '+.ainomam.com'
   - '+.aisnogames.com'
   - '+.aistudio-app.com'
   - '+.aitongqian.com'
@@ -371,6 +373,7 @@ payload:
   - '+.dfhog.com'
   - '+.dg3yy.com'
   - '+.dggdjt.com'
+  - '+.dgkux3v.cc'
   - '+.dhjsnx.com'
   - '+.dhub.kubesre.xyz'
   - '+.diandaojia.net'
@@ -432,6 +435,7 @@ payload:
   - '+.eyosc.com'
   - '+.f691ax6.cc'
   - '+.faka163.com'
+  - '+.fanconn.com'
   - '+.faramita.cloud'
   - '+.fastify.cc'
   - '+.fb71ef91e1014.beer'
@@ -662,6 +666,7 @@ payload:
   - '+.hx0.store'
   - '+.hxzhyl.com'
   - '+.hybiome.com'
+  - '+.hz-lawyer.com'
   - '+.hzhuanen.top'
   - '+.hzlawyer.net'
   - '+.hzqsn.com'
@@ -1062,6 +1067,7 @@ payload:
   - '+.quanpt.com'
   - '+.quanxinfu.com'
   - '+.quanzhua.com'
+  - '+.quarkpicture.com'
   - '+.qushuiyin.ink'
   - '+.quwan.co'
   - '+.quxuanshu.com'
