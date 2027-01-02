@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1847
+# TOTAL: 1853
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -135,6 +135,7 @@ payload:
   - DOMAIN-SUFFIX,1o057bolbb.com
   - DOMAIN-SUFFIX,1panel.dev
   - DOMAIN-SUFFIX,204cloud.com
+  - DOMAIN-SUFFIX,207888.xyz
   - DOMAIN-SUFFIX,225284.xyz
   - DOMAIN-SUFFIX,23hh.la
   - DOMAIN-SUFFIX,25mao.com
@@ -326,6 +327,7 @@ payload:
   - DOMAIN-SUFFIX,baoku.one
   - DOMAIN-SUFFIX,baominggongju.com
   - DOMAIN-SUFFIX,batchat.com
+  - DOMAIN-SUFFIX,bb1y.com
   - DOMAIN-SUFFIX,bdcb.cc
   - DOMAIN-SUFFIX,beautifulcarrot.com
   - DOMAIN-SUFFIX,belimked.com
@@ -403,6 +405,7 @@ payload:
   - DOMAIN-SUFFIX,chii.in
   - DOMAIN-SUFFIX,china-amass.com
   - DOMAIN-SUFFIX,chinatle.com
+  - DOMAIN-SUFFIX,chiptier.com
   - DOMAIN-SUFFIX,chixiatech.com
   - DOMAIN-SUFFIX,chocolateswap.com
   - DOMAIN-SUFFIX,chuangke.tv
@@ -495,6 +498,7 @@ payload:
   - DOMAIN-SUFFIX,dockerpull.pw
   - DOMAIN-SUFFIX,dothantech.com
   - DOMAIN-SUFFIX,douqq.com
+  - DOMAIN-SUFFIX,dpfydj.com
   - DOMAIN-SUFFIX,drefine.com
   - DOMAIN-SUFFIX,dropiy.com
   - DOMAIN-SUFFIX,drvceo.com
@@ -708,6 +712,7 @@ payload:
   - DOMAIN-SUFFIX,hexieark.com
   - DOMAIN-SUFFIX,hexiny.com
   - DOMAIN-SUFFIX,heysida.com
+  - DOMAIN-SUFFIX,heyyodj.com
   - DOMAIN-SUFFIX,hezuvip.com
   - DOMAIN-SUFFIX,hf-mirror.com
   - DOMAIN-SUFFIX,hfhs8x.info
@@ -719,6 +724,7 @@ payload:
   - DOMAIN-SUFFIX,hiocloud.com
   - DOMAIN-SUFFIX,hiwms.com
   - DOMAIN-SUFFIX,hjgdrop.cc
+  - DOMAIN-SUFFIX,hjryxl.com
   - DOMAIN-SUFFIX,hkchat.app
   - DOMAIN-SUFFIX,hnchasing.com
   - DOMAIN-SUFFIX,hndk1.com

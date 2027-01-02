@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1644
+# TOTAL: 1650
 
 payload:
   - '+.00333118.com'
@@ -38,6 +38,7 @@ payload:
   - '+.1o057bolbb.com'
   - '+.1panel.dev'
   - '+.204cloud.com'
+  - '+.207888.xyz'
   - '+.225284.xyz'
   - '+.23hh.la'
   - '+.25mao.com'
@@ -229,6 +230,7 @@ payload:
   - '+.baoku.one'
   - '+.baominggongju.com'
   - '+.batchat.com'
+  - '+.bb1y.com'
   - '+.bdcb.cc'
   - '+.beautifulcarrot.com'
   - '+.belimked.com'
@@ -306,6 +308,7 @@ payload:
   - '+.chii.in'
   - '+.china-amass.com'
   - '+.chinatle.com'
+  - '+.chiptier.com'
   - '+.chixiatech.com'
   - '+.chocolateswap.com'
   - '+.chuangke.tv'
@@ -398,6 +401,7 @@ payload:
   - '+.dockerpull.pw'
   - '+.dothantech.com'
   - '+.douqq.com'
+  - '+.dpfydj.com'
   - '+.drefine.com'
   - '+.dropiy.com'
   - '+.drvceo.com'
@@ -611,6 +615,7 @@ payload:
   - '+.hexieark.com'
   - '+.hexiny.com'
   - '+.heysida.com'
+  - '+.heyyodj.com'
   - '+.hezuvip.com'
   - '+.hf-mirror.com'
   - '+.hfhs8x.info'
@@ -622,6 +627,7 @@ payload:
   - '+.hiocloud.com'
   - '+.hiwms.com'
   - '+.hjgdrop.cc'
+  - '+.hjryxl.com'
   - '+.hkchat.app'
   - '+.hnchasing.com'
   - '+.hndk1.com'
